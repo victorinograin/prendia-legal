@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Mira esto en Prendía</title><meta property="og:title" content="Mira esto en Prendía"><meta property="og:description" content="Compra y vende lo que ya no usas.">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F7F3EC;color:#17140F;font:18px/1.5 system-ui,sans-serif;text-align:center}main{padding:24px}h1 i{color:#D9532B;font-style:normal}a{display:block;margin:14px auto;max-width:320px;padding:14px 20px;border-radius:14px;background:#D9532B;color:#fff;font-weight:700;text-decoration:none}a.s{background:none;color:#B23F1C}</style></head>
+<body><main><h1>prendía<i>.</i></h1><p>Alguien te compartió un producto.</p><a id="o" href="#">Abrir en Prendía</a><a class="s" id="t" href="https://play.google.com/store/apps/details?id=co.prendia.prendia">Descargar la app</a></main>
+<script>
+var s=new URLSearchParams(location.search).get('s')||'',t='https://play.google.com/store/apps/details?id=co.prendia.prendia',o=document.getElementById('o');
+if(!/^[a-z0-9-]{3,120}$/.test(s))o.style.display='none';
+else{o.href=/android/i.test(navigator.userAgent)?'intent://app/p/'+s+'#Intent;scheme=prendia;package=co.prendia.prendia;S.browser_fallback_url='+encodeURIComponent(t)+';end':t}
+</script></body></html>
